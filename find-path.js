@@ -18,7 +18,7 @@ const findPath = (object, path) => {
   // write logic here
   const pathArr = path.split('.');
   let obj = object;
-  for(let key of pathArr){
+  for(let key of pathArr ){
    obj = obj?.[key];
    if(obj === undefined)
     return obj; 
